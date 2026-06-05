@@ -7,7 +7,7 @@ import ChatPanel from './ChatPanel'
 const TITLES = {
   about: 'about.txt',
   skills: 'skills.md',
-  timeline: 'timeline.sh — experience',
+  timeline: 'workexp.sh — experience',
   projects: 'projects.json',
   edu: 'edu.log — education',
   hire: 'hire.me — contact',

@@ -113,7 +113,7 @@ export const projects = [
     description:
       'Conversational AI chatbot using RAG and vectorization that serves personalized diet and workout plans — 95%+ user satisfaction across 50+ testers. Coordinated 6 specialist agents via LangGraph with Chain-of-Thought and Few-Shot prompting, plus safety guardrails for caloric floors, allergen screening, and eating-disorder detection. Deployed on Streamlit with Google Calendar integration, cutting plan creation from 20+ minutes to under 2.',
     tags: ['RAG', 'LangGraph', 'Streamlit', 'LLM'],
-    links: { repo: '', live: '' },
+    links: { repo: 'https://github.com/AkashMalhotra2022/FITGEN.AI', live: '' },
   },
   {
     name: 'flywise',
@@ -122,7 +122,7 @@ export const projects = [
     description:
       'Airflow-orchestrated pipeline ingesting flight data every 15 minutes into Snowflake bronze/silver/gold tables, with threshold-based disruption alerts for 100+ users. Designed a Snowflake star schema with clustering keys over 1M+ venue records from Google Places API, cutting query latency from 8s to under 1s. Added semantic search using Snowflake Cortex vector embeddings and Mistral Large 2.',
     tags: ['Airflow', 'Snowflake', 'Cortex', 'Mistral'],
-    links: { repo: '', live: '' },
+    links: { repo: 'https://github.com/AkashMalhotra2022/Team9_FlyWiseAI', live: '' },
   },
   {
     name: 'imdb-pipeline',
@@ -131,7 +131,7 @@ export const projects = [
     description:
       'End-to-end IMDb data pipeline in Snowflake, cleaning 7 messy public TSV sources with Python, pandas, ydata-profiling, and Alteryx (\\N nulls, encoding issues, mixed types). Modeled a star/snowflake warehouse schema in ER/Studio with fact, dimension, and bridge tables. Automated incremental daily ingestion via Azure Data Factory, delivering curated Silver/Gold tables for Power BI.',
     tags: ['Snowflake', 'Azure Data Factory', 'pandas', 'Power BI'],
-    links: { repo: '', live: '' },
+    links: { repo: 'https://github.com/AkashMalhotra2022/IMDB_GROUP_PROJ', live: '' },
   },
 ]
 
@@ -153,7 +153,7 @@ export const education = [
 // File-card dock on the right of the scene. `id` maps to a window renderer.
 export const files = [
   { id: 'chat', label: 'ask', ext: '.ai', tab: '#9be64f', title: 'ask.ai — résumé + LinkedIn Q&A' },
-  { id: 'timeline', label: 'timeline', ext: '.sh', tab: '#7ee787', title: 'timeline.sh — experience' },
+  { id: 'timeline', label: 'workexp', ext: '.sh', tab: '#7ee787', title: 'workexp.sh — experience' },
   { id: 'projects', label: 'projects', ext: '.json', tab: '#56d4dd', title: 'projects.json' },
   { id: 'skills', label: 'skills', ext: '.md', tab: '#d2a8ff', title: 'skills.md' },
   { id: 'edu', label: 'edu', ext: '.log', tab: '#e3b341', title: 'edu.log — education' },

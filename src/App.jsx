@@ -7,7 +7,7 @@ import SocialDock from './components/SocialDock'
 import WindowModal from './components/WindowModal'
 
 export default function App() {
-  const [theme, setTheme] = useState('night')
+  const [theme, setTheme] = useState('day')
   const [openId, setOpenId] = useState(null)
 
   useEffect(() => {

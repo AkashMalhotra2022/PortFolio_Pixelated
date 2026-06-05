@@ -163,6 +163,14 @@
 @keyframes spin {
   to { transform: rotate(360deg); }
 }
+@keyframes fly-across {
+  from { transform: translateX(-60px); }
+  to { transform: translateX(115vw); }
+}
+@keyframes flap {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(0.45); }
+}
 
 @media (prefers-reduced-motion: reduce) {
   *,

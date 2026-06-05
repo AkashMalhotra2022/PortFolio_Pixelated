@@ -113,6 +113,44 @@ function PixelMoon() {
   )
 }
 
+// A small pixel seagull that flies across the sky with flapping wings.
+function Bird({ top, size, duration, delay }) {
+  return (
+    <div
+      className="absolute left-0"
+      style={{ top, animation: `fly-across ${duration}s linear ${delay}s infinite` }}
+    >
+      <svg
+        width={size}
+        height={size * 0.5}
+        viewBox="0 0 20 10"
+        style={{ display: 'block', animation: 'flap 0.5s ease-in-out infinite', transformOrigin: 'center' }}
+      >
+        <path
+          d="M1 7 L5 3 L9 7 M9 7 L13 3 L17 7"
+          fill="none"
+          stroke="#33485e"
+          strokeWidth="1.6"
+          shapeRendering="crispEdges"
+        />
+      </svg>
+    </div>
+  )
+}
+
+// A little flock (3 close together) plus a couple of solo birds.
+function Birds() {
+  return (
+    <>
+      <Bird top="17%" size={22} duration={17} delay={0} />
+      <Bird top="21%" size={17} duration={17} delay={0.5} />
+      <Bird top="19%" size={19} duration={17} delay={1} />
+      <Bird top="40%" size={15} duration={24} delay={6} />
+      <Bird top="58%" size={20} duration={20} delay={11} />
+    </>
+  )
+}
+
 export default function SceneBackground({ theme = 'night' }) {
   return (
     <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
@@ -131,10 +169,9 @@ export default function SceneBackground({ theme = 'night' }) {
         }}
       />
 
-      {/* parallax star layers (far → near). Dimmer in day. */}
-      <StarLayer tile={170} dot={2} duration={240} scroll={-170} opacity={theme === 'day' ? 0.18 : 0.35} parallax={3} />
-      <StarLayer tile={120} dot={2} duration={150} scroll={-120} opacity={theme === 'day' ? 0.3 : 0.6} parallax={6} />
-      <StarLayer tile={90} dot={3} duration={90} scroll={-90} opacity={theme === 'day' ? 0.45 : 0.9} parallax={10} />
+      {/* parallax star layers — small + sparse (fewer, tiny dots). Dimmer in day. */}
+      <StarLayer tile={300} dot={1} duration={260} scroll={-300} opacity={theme === 'day' ? 0.1 : 0.4} parallax={3} />
+      <StarLayer tile={240} dot={1} duration={150} scroll={-240} opacity={theme === 'day' ? 0.14 : 0.55} parallax={7} />
 
       {/* sun / moon */}
       <div
@@ -166,6 +203,9 @@ export default function SceneBackground({ theme = 'night' }) {
         <CloudSet />
         <CloudSet />
       </div>
+
+      {/* birds — day only */}
+      {theme === 'day' && <Birds />}
     </div>
   )
 }

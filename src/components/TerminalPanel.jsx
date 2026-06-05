@@ -20,7 +20,7 @@ export default function TerminalPanel({ onOpen }) {
       {/* Identity card */}
       <div className="flex flex-col items-center gap-3 text-center">
         <PixelAvatar />
-        <h1 className="label-pixel text-base leading-relaxed" style={{ color: 'var(--green)' }}>
+        <h1 className="label-pixel text-xs leading-relaxed sm:text-base" style={{ color: 'var(--green)' }}>
           {profile.displayName}
         </h1>
         <p className="term-text" style={{ color: 'var(--text)' }}>
@@ -73,7 +73,7 @@ export default function TerminalPanel({ onOpen }) {
             ./skills.sh
           </button>
           <button className="pixel-btn" onClick={() => onOpen('timeline')}>
-            ./timeline.sh
+            ./workexp.sh
           </button>
           <button className="pixel-btn" onClick={() => onOpen('hire')}>
             ./hire.sh

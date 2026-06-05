@@ -4,7 +4,7 @@ function FileCard({ file, onOpen }) {
   return (
     <button
       onClick={() => onOpen(file.id)}
-      className="pixel-box crt group relative w-[120px] cursor-pointer p-3 text-left transition-transform duration-100 hover:-translate-x-1 hover:-translate-y-1"
+      className="pixel-box crt group relative w-[96px] cursor-pointer p-2.5 text-left transition-transform duration-100 hover:-translate-x-1 hover:-translate-y-1 sm:w-[120px] sm:p-3"
     >
       {/* folder tab */}
       <span
@@ -23,7 +23,7 @@ function FileCard({ file, onOpen }) {
 
 export default function FileDock({ onOpen }) {
   return (
-    <div className="flex flex-col items-end gap-3">
+    <div className="flex flex-col items-end gap-2 sm:gap-3">
       {files.map((f) => (
         <FileCard key={f.id} file={f} onOpen={onOpen} />
       ))}
