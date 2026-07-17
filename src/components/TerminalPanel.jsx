@@ -75,6 +75,9 @@ export default function TerminalPanel({ onOpen }) {
           <button className="pixel-btn" onClick={() => onOpen('timeline')}>
             ./workexp.sh
           </button>
+          <button className="pixel-btn" onClick={() => onOpen('projects')}>
+            ./projects.sh
+          </button>
           <button className="pixel-btn" onClick={() => onOpen('hire')}>
             ./hire.sh
           </button>

@@ -8,7 +8,7 @@ const TITLES = {
   about: 'about.txt',
   skills: 'skills.md',
   timeline: 'workexp.sh — experience',
-  projects: 'projects.json',
+  projects: 'projects.list',
   edu: 'edu.log — education',
   hire: 'hire.me — contact',
   chat: 'ask.ai — résumé + LinkedIn Q&A',
@@ -93,18 +93,20 @@ function ProjectsView() {
         <div key={p.name} className="pixel-box p-4">
           <div className="flex flex-wrap items-baseline justify-between gap-x-3">
             <p className="term-text" style={{ color: 'var(--green)' }}>
-              {'{'} "{p.name}" {'}'}
+              {p.title}
             </p>
             <p className="term-text" style={{ color: 'var(--text-dim)' }}>
               {p.date}
             </p>
           </div>
-          <p className="term-text mt-1" style={{ color: 'var(--white)' }}>
-            {p.title}
-          </p>
-          <p className="term-text mt-1" style={{ color: 'var(--text)' }}>
-            {p.description}
-          </p>
+          <ul className="mt-2 space-y-1">
+            {p.points.map((pt, i) => (
+              <li key={i} className="term-text flex gap-2" style={{ color: 'var(--text)' }}>
+                <span style={{ color: 'var(--green)' }}>›</span>
+                <span>{pt}</span>
+              </li>
+            ))}
+          </ul>
           <div className="mt-2 flex flex-wrap gap-2">
             {p.tags.map((t) => (
               <span key={t} className="term-text" style={{ color: 'var(--green-dim)' }}>

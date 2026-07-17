@@ -107,11 +107,27 @@ export const experience = [
 
 export const projects = [
   {
+    name: 'ecommerce-lakehouse',
+    title: 'Real-Time E-Commerce Lakehouse — Medallion Architecture on Delta Lake',
+    date: 'Jun 2026',
+    points: [
+      'End-to-end lakehouse for Brazilian e-commerce (Olist, ~100K orders) built on the medallion architecture with Databricks, Spark, and Delta Lake.',
+      'Dual ingestion pairs batch CSV loads with a synthetic real-time event stream through AWS Kinesis → Firehose → S3, all provisioned with Terraform.',
+      'First-class quarantine pattern routes failing rows to a dedicated schema with machine-readable reasons — quarantining 72 invalid records at a 2.88% streaming rate — instead of silently dropping them.',
+      'Modeled a conformed star schema (4 dimensions, 2 facts) served through dbt marts with not_null/unique/relationship tests, hitting 0 referential-integrity orphans across R$16.01M revenue over 99.4K orders.',
+    ],
+    tags: ['Databricks', 'Delta Lake', 'dbt', 'AWS Kinesis'],
+    links: { repo: 'https://github.com/AkashMalhotra2022/real-time-ecommerce-lakehouse', live: '' },
+  },
+  {
     name: 'ai-fitness-coach',
     title: 'AI Fitness Coaching System — LLM Chatbot with RAG',
     date: 'May 2026',
-    description:
-      'Conversational AI chatbot using RAG and vectorization that serves personalized diet and workout plans — 95%+ user satisfaction across 50+ testers. Coordinated 6 specialist agents via LangGraph with Chain-of-Thought and Few-Shot prompting, plus safety guardrails for caloric floors, allergen screening, and eating-disorder detection. Deployed on Streamlit with Google Calendar integration, cutting plan creation from 20+ minutes to under 2.',
+    points: [
+      'Conversational AI chatbot using RAG and vectorization that serves personalized diet and workout plans — 95%+ user satisfaction across 50+ testers.',
+      'Coordinated 6 specialist agents via LangGraph with Chain-of-Thought and Few-Shot prompting, plus safety guardrails for caloric floors, allergen screening, and eating-disorder detection.',
+      'Deployed on Streamlit with Google Calendar integration, cutting plan creation from 20+ minutes to under 2.',
+    ],
     tags: ['RAG', 'LangGraph', 'Streamlit', 'LLM'],
     links: { repo: 'https://github.com/AkashMalhotra2022/FITGEN.AI', live: '' },
   },
@@ -119,8 +135,11 @@ export const projects = [
     name: 'flywise',
     title: 'FlyWise — Real-Time Flight Disruption Data Platform',
     date: 'Dec 2025',
-    description:
-      'Airflow-orchestrated pipeline ingesting flight data every 15 minutes into Snowflake bronze/silver/gold tables, with threshold-based disruption alerts for 100+ users. Designed a Snowflake star schema with clustering keys over 1M+ venue records from Google Places API, cutting query latency from 8s to under 1s. Added semantic search using Snowflake Cortex vector embeddings and Mistral Large 2.',
+    points: [
+      'Airflow-orchestrated pipeline ingesting flight data every 15 minutes into Snowflake bronze/silver/gold tables, with threshold-based disruption alerts for 100+ users.',
+      'Designed a Snowflake star schema with clustering keys over 1M+ venue records from Google Places API, cutting query latency from 8s to under 1s.',
+      'Added semantic search using Snowflake Cortex vector embeddings and Mistral Large 2.',
+    ],
     tags: ['Airflow', 'Snowflake', 'Cortex', 'Mistral'],
     links: { repo: 'https://github.com/AkashMalhotra2022/Team9_FlyWiseAI', live: '' },
   },
@@ -128,8 +147,11 @@ export const projects = [
     name: 'imdb-pipeline',
     title: 'IMDb Data Integration Pipeline',
     date: 'Apr 2025',
-    description:
-      'End-to-end IMDb data pipeline in Snowflake, cleaning 7 messy public TSV sources with Python, pandas, ydata-profiling, and Alteryx (\\N nulls, encoding issues, mixed types). Modeled a star/snowflake warehouse schema in ER/Studio with fact, dimension, and bridge tables. Automated incremental daily ingestion via Azure Data Factory, delivering curated Silver/Gold tables for Power BI.',
+    points: [
+      'End-to-end IMDb data pipeline in Snowflake, cleaning 7 messy public TSV sources with Python, pandas, ydata-profiling, and Alteryx (\\N nulls, encoding issues, mixed types).',
+      'Modeled a star/snowflake warehouse schema in ER/Studio with fact, dimension, and bridge tables.',
+      'Automated incremental daily ingestion via Azure Data Factory, delivering curated Silver/Gold tables for Power BI.',
+    ],
     tags: ['Snowflake', 'Azure Data Factory', 'pandas', 'Power BI'],
     links: { repo: 'https://github.com/AkashMalhotra2022/IMDB_GROUP_PROJ', live: '' },
   },
@@ -154,7 +176,7 @@ export const education = [
 export const files = [
   { id: 'chat', label: 'ask', ext: '.ai', tab: '#9be64f', title: 'ask.ai — résumé + LinkedIn Q&A' },
   { id: 'timeline', label: 'workexp', ext: '.sh', tab: '#7ee787', title: 'workexp.sh — experience' },
-  { id: 'projects', label: 'projects', ext: '.json', tab: '#56d4dd', title: 'projects.json' },
+  { id: 'projects', label: 'projects', ext: '.list', tab: '#56d4dd', title: 'projects.list' },
   { id: 'skills', label: 'skills', ext: '.md', tab: '#d2a8ff', title: 'skills.md' },
   { id: 'edu', label: 'edu', ext: '.log', tab: '#e3b341', title: 'edu.log — education' },
   { id: 'hire', label: 'hire', ext: '.me', tab: '#ff7b9c', title: 'hire.me — contact' },
